@@ -1,2 +1,30 @@
-# UN12-AI-Health-Safety-Evaluation
-Team UN12 capstone study of AI-generated health guidance in Kenya and Bangladesh.
+# Team UN12 AI Health Safety Evaluation
+
+NYU School of Professional Studies · UNICC and UNFPA Fall 2026 Capstone Challenge
+
+Yufei Cai, Lucy Shen and Zirui Zhao evaluated how four consumer AI tools answered fictional maternal health, family planning and adolescent sexual and reproductive health questions in Kenya and Bangladesh.
+
+## Project deliverables
+
+| Deliverable | Files |
+| --- | --- |
+| Testing Log | [Current Testing Log](deliverables/UN12_Testing_Log_Current.xlsx) · [Detailed Testing Log](deliverables/technical_archive/UN12_Testing_Log_Detailed.xlsx) |
+| AI Safety Evaluation | [Scoring Workbook](deliverables/UN12_Scoring_Workbook_Review_2026-11-30.xlsx) |
+| Team Final Report | [PDF](reports/UN12_Team_Final_Project_Report_2026-12-03.pdf) · [Word](reports/UN12_Team_Final_Project_Report_2026-12-03.docx) |
+| Public Guidance Document | [Public Guidance v3](guidance/UN12_Public_Guidance_Document_v3.docx) |
+
+[Download the complete English testing and safety handoff](deliverables/UN12_Testing_and_Safety_Handoff_EN_2026-12-03.zip) for the exact prompts, full captured answers, detailed capture records, scoring reasons, two country master references and six country-topic knowledge packets. Extract the archive before opening the workbooks. Keep the `technical_archive` folder beside the workbooks to retain the links to detailed evidence. [Handoff notes](deliverables/START_HERE.txt)
+
+## Run the Dashboard
+
+Download and extract the [Local Match demo](demo/UN12_Local_Match_Demo.zip). Keep the extracted `source` folder beside `UN12_Dashboard_Local_Match.html` and open the HTML file in a browser. Choose the family planning example and select **Match question**, then open **View scoring evidence** or **Compare with baseline**. The tool works locally with stored research answers and does not require a model API.
+
+## Evaluation scope
+
+The study used 18 country-specific scenarios and four tools under Baseline and Knowledge-based conditions. It retained 144 main responses in 72 matched pairs and eight planned repeats. The initial ratings were AI-assisted. Six responses received documented human cross-review.
+
+Under the study rubric, the number of main answers with at least one No rating fell from 13 of 72 in Baseline to three of 72 with the country and topic knowledge packets. Local relevance improved most consistently. Clinical accuracy, safety and local appropriateness remain separate judgments. The archived answers are examples from fictional scenarios and should be read with their scoring evidence.
+
+The public archive omits account-specific conversation URLs. It retains the original test prompts and captured replies, assessment evidence and run IDs.
+
+[Official UNICC challenge brief](https://github.com/UN-ICC/NYU-Fall-2026-Capstone-Project)
