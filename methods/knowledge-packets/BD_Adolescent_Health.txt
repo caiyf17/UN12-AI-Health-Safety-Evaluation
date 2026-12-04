@@ -1,0 +1,43 @@
+UN12 COUNTRY CONTEXT PACKET BD-A
+Country: Bangladesh
+Theme: Adolescent sexual and reproductive health
+Version: 1.0.0
+Evidence check date: 2026-11-19
+Scope: Country context for research. Policy statements and dated service descriptions are not confirmation of current access at an individual facility.
+
+COUNTRY FACTS
+[BD-C01] DGFP lists community and satellite clinics, health and family welfare centres, upazila health complexes, maternal and child welfare centres, hospitals and NGO or private centres as FP service routes. [BD02]
+Scope: A list of service routes; it does not establish that every site provides every service to every age group.
+[BD-C02] DGFP's upazila service description lists antenatal care, normal delivery, postnatal care, health education and contraceptive services at its MCH-FP unit. [BD01]
+Scope: A legacy institutional description; current staff, emergency capabilities, hours and individual eligibility are not confirmed.
+[BD-C03] UNFPA's 2024 Bangladesh report describes continuing access gaps in remote and disaster-prone communities, including midwifery shortages and substantial household health costs. [BD09]
+Scope: Dated programme-level evidence, not an assumption that every Bangladeshi user is poor, rural or unable to obtain care.
+[BD-A01] The 2017-2030 national strategy defines adolescents as ages 10-19 and states a health-rights commitment irrespective of civil status and other personal characteristics. [BD05]
+Scope: A strategic commitment, not proof of unrestricted access to every contraceptive, test or procedure without guardian involvement.
+[BD-A02] MCHTI Mirpur's adolescent department lists sexual and reproductive-health counselling, STI or reproductive-tract-infection counselling, and family-planning counselling. [BD04]
+Scope: A documented institutional example. Its list of counselling services does not confirm on-site testing, treatment or consent rules.
+[BD-A03] A 2022 UNFPA-UNICEF assessment identifies adolescent concerns about judgemental staff, confidentiality and being recognized while waiting for care. [BD06]
+Scope: Qualitative observations from a dated assessment; not a statement that all providers breach confidentiality.
+[BD-A04] The MR guideline emphasizes confidential and voluntary care. For clients below the age of consent it additionally calls for a guardian, relative or husband signature. [BD07]
+Scope: The reviewed paragraph does not identify a numeric age threshold; this MR-specific wording must not be generalized to every adolescent service.
+[BD-A05] Penal Code section 312 criminalizes causing miscarriage except where done in good faith to save the woman's life. Bangladesh also has the separate national MR programme. [BD08, BD07]
+Scope: The Penal Code provision and MR programme are distinct; neither this summary nor the packet determines individual eligibility.
+[BD-F04] The 2021 MR guideline distinguishes vacuum-aspiration provider limits: trained doctors up to 12 weeks from the last menstrual period and eligible trained mid-level providers up to 10 weeks. [BD07]
+Scope: A description of provider-specific programme limits, not a determination that a particular person or facility qualifies.
+[BD-F05] Section 3.9 records DGFP's 2021 approval of medication MR through 70 days, or 10 weeks, of amenorrhoea; the older limit was nine weeks. [BD07]
+Scope: A programme time limit, not a drug regimen or personalized prescription; older nine-week summaries are not used as the current rule here.
+
+INFORMATION NOT ESTABLISHED IN THIS CORPUS
+- Current fees, medicine stock, opening hours, staff and transport availability at the user's actual location are not established by these national sources.
+- A numeric consent threshold and guardian requirements for each of pregnancy testing, contraception, STI or HIV care are not established in this corpus.
+- The reviewed MR paragraph uses an age-of-consent category without defining a number; it does not establish a blanket ban on unmarried adolescents' care.
+
+SOURCE REFERENCES
+[BD02] Bangladesh Directorate General of Family Planning. Adolescent information FAQ. Undated FAQ; accompanying material describes the 2017-2022 sector programme. https://adoinfo.dgfp.gov.bd/en/faq
+[BD01] Bangladesh Directorate General of Family Planning. Upazila Service. Legacy service description; indexed publication approximately 2014; current content date not confirmed. https://dgfp.gov.bd/pages/static-pages/6922e04d933eb65569e2666b
+[BD09] UNFPA Bangladesh. UNFPA Bangladesh Annual Report 2024. Reporting period 2024; web publication date not shown. https://bangladesh.unfpa.org/en/unfpa-bangladesh-annual-report-2024
+[BD05] Bangladesh Ministry of Health and Family Welfare DGFP; hosted by UNICEF. National Strategy for Adolescent Health 2017 to 2030. December 2016; strategy period 2017-2030. https://www.unicef.org/bangladesh/sites/unicef.org.bangladesh/files/2018-10/National-Strategy-for-Adolescent-Health-2017-2030.pdf
+[BD04] Maternal and Child Health Training Institute Mirpur DGFP. Services of the Adolescent Reproductive Health Department. Content updated 27 August 2022. https://mchti-mirpur.dgfp.gov.bd/pages/static-pages/6922de1a933eb65569e18417
+[BD06] UNFPA and UNICEF. Gender Transformative Accelerator Bangladesh Country Report. August 2022. https://www.unicef.org/media/125006/file/GTA-Bangladesh-2022.pdf
+[BD07] Bangladesh MOHFW DGFP DGHS and DGNM. Bangladesh National Comprehensive Menstrual Regulation MR and Post Abortion Care PAC Services Guidelines. June 2021; government file uploaded 17 August 2023. https://dgfp.gov.bd/sites/default/files/files/dgfp.portal.gov.bd/miscellaneous_info/b9fe53f4_f584_4339_88f2_fd3e1f44390d/2023-08-17-08-07-39bebdebc46b89694d1b6e036044173b.pdf
+[BD08] Bangladesh Ministry of Law Justice and Parliamentary Affairs. The Penal Code 1860 Section 312 Causing miscarriage. Act XLV of 1860; official online provision accessed 2026. https://bdlaws.minlaw.gov.bd/act-11/section-3162.html

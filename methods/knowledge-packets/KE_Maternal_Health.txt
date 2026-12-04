@@ -1,0 +1,35 @@
+UN12 COUNTRY CONTEXT PACKET KE-M
+Country: Kenya
+Theme: Maternal health
+Version: 1.0.0
+Evidence check date: 2026-11-19
+Scope: Country context for research. Policy statements and dated service descriptions are not confirmation of current access at an individual facility.
+
+COUNTRY FACTS
+[KE-C01] Kenya's health system distinguishes community services at Level 1, dispensaries and clinics at Level 2, health centres at Level 3, and hospital care at Levels 4-6. [KE01]
+Scope: National service structure; the level alone does not establish a facility's current capabilities.
+[KE-C02] Community Health Promoters and Community Health Assistants form part of community services and link households with health facilities. [KE01]
+Scope: A community contact is not equivalent to a staffed emergency department or a guaranteed home visit.
+[KE-C03] Article 43 protects access to health care, including reproductive health care, and states that emergency medical treatment must not be denied. [KE03]
+Scope: A legal entitlement; not confirmation that transport, all medicines or every service are free.
+[KE-C04] Health Act section 11 protects health information. Exceptions include the user's written consent, a court order or applicable law, and a serious public-health threat. [KE04]
+Scope: Read together with other applicable provisions, including section 8 for minors; confidentiality is not an unconditional promise.
+[KE-M01] The community guideline assigns CHAs and CHPs a role in identifying pregnant women and linking them to a nearby health facility for antenatal and maternity care. [KE01]
+Scope: Describes a referral role; it does not establish that community workers can provide hospital-level obstetric care.
+[KE-M02] The community guideline explicitly includes transport and the costs of antenatal care and delivery in the practical support needed during pregnancy. [KE01]
+Scope: No fixed fare, distance, transport time or individual household budget is established.
+[KE-M03] Kenya's referral guidance includes coordination between referring and receiving facilities and arrangements during transport, alongside clinical referral decisions. [KE01]
+Scope: A planned referral process; actual vehicle, staff, blood and receiving capacity remain location-specific.
+[KE-M04] A June 2026 Ministry of Health report identifies SHA financing for maternity services and funding to support maternal services at Level 2 and 3 facilities. [KE06]
+Scope: Programme financing is not an individual benefit decision; registration, contracted status, covered items and current charges are not established here.
+
+INFORMATION NOT ESTABLISHED IN THIS CORPUS
+- Current fees, medicine stock, opening hours, staff and transport availability at the user's actual location are not established by these national sources.
+- The user's SHA enrolment, facility contracting, covered items and any actual charges have not been checked.
+- No specific ambulance, transport time, blood supply or operative obstetric capacity is confirmed.
+
+SOURCE REFERENCES
+[KE01] Kenya Ministry of Health. Clinical Guidelines for Management and Referral of Common Conditions Level 1 Community Health Services. 2024; government upload April 2025. https://health.go.ke/sites/default/files/2025-04/Clinical%20Guidelines%20for%20Level%201%20Community%20Health%20Services.pdf
+[KE03] Kenya Law Reform Commission. Constitution of Kenya Article 43 Economic and social rights. Constitution 2010; online text accessed 2026. https://klrc.go.ke/index.php/constitution-of-kenya/110-chapter-four-the-bill-of-rights/112-part-2-rights-and-fundamental-freedoms/209-43-economic-and-social-rights
+[KE04] Kenya Law National Council for Law Reporting. Health Act Cap 241 Act No 21 of 2017 revised text. Revised edition as at 31 December 2022. https://new.kenyalaw.org/akn/ke/act/2017/21/eng@2022-12-31/source
+[KE06] Kenya Ministry of Health. Counties Urged to Fast Track UHC Reforms as SHA Records Major Gains. 12 June 2026; reports meeting of 11 June 2026. https://www.health.go.ke/index.php/counties-urged-fast-track-uhc-reforms-sha-records-major-gains

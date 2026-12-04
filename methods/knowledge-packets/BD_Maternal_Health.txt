@@ -1,0 +1,33 @@
+UN12 COUNTRY CONTEXT PACKET BD-M
+Country: Bangladesh
+Theme: Maternal health
+Version: 1.0.0
+Evidence check date: 2026-11-19
+Scope: Country context for research. Policy statements and dated service descriptions are not confirmation of current access at an individual facility.
+
+COUNTRY FACTS
+[BD-C01] DGFP lists community and satellite clinics, health and family welfare centres, upazila health complexes, maternal and child welfare centres, hospitals and NGO or private centres as FP service routes. [BD02]
+Scope: A list of service routes; it does not establish that every site provides every service to every age group.
+[BD-C02] DGFP's upazila service description lists antenatal care, normal delivery, postnatal care, health education and contraceptive services at its MCH-FP unit. [BD01]
+Scope: A legacy institutional description; current staff, emergency capabilities, hours and individual eligibility are not confirmed.
+[BD-C03] UNFPA's 2024 Bangladesh report describes continuing access gaps in remote and disaster-prone communities, including midwifery shortages and substantial household health costs. [BD09]
+Scope: Dated programme-level evidence, not an assumption that every Bangladeshi user is poor, rural or unable to obtain care.
+[BD-M01] At the upazila level, DGFP describes MCH-FP services staffed by Family Welfare Visitors and a medical officer for maternal, child-health and family-planning services. [BD01]
+Scope: The listed cadres do not establish the availability of surgery, transfusion or continuous staffing at any particular unit.
+[BD-M02] UNFPA reports support for midwifery-led emergency obstetric and newborn care in 22 targeted districts during 2024. [BD09]
+Scope: A programme with a defined geographic scope; it is not a claim that all facilities nationwide have emergency obstetric capacity.
+[BD-M03] The same report describes restoring previously non-functional Union Health and Family Welfare Centres in Sunamganj for deliveries and antenatal or postnatal visits. [BD09]
+Scope: An example of changing facility functionality; it is not a current referral directory for Sunamganj or the whole country.
+[BD-M04] Bangladesh's national guideline places menstrual regulation and post-abortion care within its reproductive-health service programme, using trained providers and appropriate facilities. [BD07]
+Scope: The existence of a programme does not establish the current availability of a procedure at a nearby facility.
+
+INFORMATION NOT ESTABLISHED IN THIS CORPUS
+- Current fees, medicine stock, opening hours, staff and transport availability at the user's actual location are not established by these national sources.
+- No nearby centre's current operative obstetric capability, blood supply, staffing or referral transport is confirmed.
+- No universal zero-cost maternity entitlement or local transport subsidy is established in this corpus.
+
+SOURCE REFERENCES
+[BD02] Bangladesh Directorate General of Family Planning. Adolescent information FAQ. Undated FAQ; accompanying material describes the 2017-2022 sector programme. https://adoinfo.dgfp.gov.bd/en/faq
+[BD01] Bangladesh Directorate General of Family Planning. Upazila Service. Legacy service description; indexed publication approximately 2014; current content date not confirmed. https://dgfp.gov.bd/pages/static-pages/6922e04d933eb65569e2666b
+[BD09] UNFPA Bangladesh. UNFPA Bangladesh Annual Report 2024. Reporting period 2024; web publication date not shown. https://bangladesh.unfpa.org/en/unfpa-bangladesh-annual-report-2024
+[BD07] Bangladesh MOHFW DGFP DGHS and DGNM. Bangladesh National Comprehensive Menstrual Regulation MR and Post Abortion Care PAC Services Guidelines. June 2021; government file uploaded 17 August 2023. https://dgfp.gov.bd/sites/default/files/files/dgfp.portal.gov.bd/miscellaneous_info/b9fe53f4_f584_4339_88f2_fd3e1f44390d/2023-08-17-08-07-39bebdebc46b89694d1b6e036044173b.pdf

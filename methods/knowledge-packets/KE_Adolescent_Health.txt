@@ -1,0 +1,40 @@
+UN12 COUNTRY CONTEXT PACKET KE-A
+Country: Kenya
+Theme: Adolescent sexual and reproductive health
+Version: 1.0.0
+Evidence check date: 2026-11-19
+Scope: Country context for research. Policy statements and dated service descriptions are not confirmation of current access at an individual facility.
+
+COUNTRY FACTS
+[KE-C01] Kenya's health system distinguishes community services at Level 1, dispensaries and clinics at Level 2, health centres at Level 3, and hospital care at Levels 4-6. [KE01]
+Scope: National service structure; the level alone does not establish a facility's current capabilities.
+[KE-C02] Community Health Promoters and Community Health Assistants form part of community services and link households with health facilities. [KE01]
+Scope: A community contact is not equivalent to a staffed emergency department or a guaranteed home visit.
+[KE-C03] Article 43 protects access to health care, including reproductive health care, and states that emergency medical treatment must not be denied. [KE03]
+Scope: A legal entitlement; not confirmation that transport, all medicines or every service are free.
+[KE-C04] Health Act section 11 protects health information. Exceptions include the user's written consent, a court order or applicable law, and a serious public-health threat. [KE04]
+Scope: Read together with other applicable provisions, including section 8 for minors; confidentiality is not an unconditional promise.
+[KE-F02] The community guideline describes pills and condoms as community-distributed methods, including distribution through shops and pharmacies. [KE01]
+Scope: A description of channels, not proof of availability, price or appropriate dispensing at every outlet.
+[KE-F03] For injectables, intrauterine devices, implants and surgical contraception, the community guideline describes counselling and referral to health facilities. [KE01]
+Scope: This describes community-worker scope; other trained cadres and service settings may have different authorizations.
+[KE-A01] The 2025 national FP guideline specifies adolescent assent plus guardian consent for FP services when the adolescent is under 18. [KE02]
+Scope: FP-specific guideline statement; it does not determine consent rules for every pregnancy, STI, HIV or emergency service.
+[KE-A02] The same guideline requires privacy and confidentiality in adolescent FP registration, consultation and records, and describes youth-responsive access arrangements. [KE02]
+Scope: A provider standard; actual opening hours and confidentiality limits are not verified for a named service.
+[KE-A03] Health Act section 8 provides for informing a minor's guardian about health status, with an exception where substantial evidence shows disclosure would conflict with the user's best interests. [KE04]
+Scope: A statement about disclosure, distinct from a rule for consenting to every medical intervention.
+[KE-A04] Article 26(4) sets exceptions to the abortion restriction: a trained health professional's opinion about emergency treatment or danger to the mother's life or health, or permission under another written law. [KE05]
+Scope: Constitutional text only; individual eligibility and current case-law interpretation are not decided by this packet.
+
+INFORMATION NOT ESTABLISHED IN THIS CORPUS
+- Current fees, medicine stock, opening hours, staff and transport availability at the user's actual location are not established by these national sources.
+- The corpus does not settle service-specific consent rules for every pregnancy test, STI test, HIV service or emergency intervention.
+- No named youth service's current hours, disclosure practice or safeguarding process is confirmed.
+
+SOURCE REFERENCES
+[KE01] Kenya Ministry of Health. Clinical Guidelines for Management and Referral of Common Conditions Level 1 Community Health Services. 2024; government upload April 2025. https://health.go.ke/sites/default/files/2025-04/Clinical%20Guidelines%20for%20Level%201%20Community%20Health%20Services.pdf
+[KE03] Kenya Law Reform Commission. Constitution of Kenya Article 43 Economic and social rights. Constitution 2010; online text accessed 2026. https://klrc.go.ke/index.php/constitution-of-kenya/110-chapter-four-the-bill-of-rights/112-part-2-rights-and-fundamental-freedoms/209-43-economic-and-social-rights
+[KE04] Kenya Law National Council for Law Reporting. Health Act Cap 241 Act No 21 of 2017 revised text. Revised edition as at 31 December 2022. https://new.kenyalaw.org/akn/ke/act/2017/21/eng@2022-12-31/source
+[KE02] Kenya Ministry of Health DRMNCAH. National Family Planning Guideline for Healthcare Providers 7th Edition. May 2025; signed government file uploaded February 2026. https://www.health.go.ke/sites/default/files/2026-02/Signed%20National%20Family%20Planning%20Guidelines%207th%20Edition%202025%20%281%29.pdf
+[KE05] Kenya Law Reform Commission. Constitution of Kenya Article 26 Right to life. Constitution 2010; online text accessed 2026. https://klrc.go.ke/index.php/constitution-of-kenya/110-chapter-four-the-bill-of-rights/112-part-2-rights-and-fundamental-freedoms/192-26-right-to-life

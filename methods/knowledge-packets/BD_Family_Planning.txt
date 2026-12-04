@@ -1,0 +1,36 @@
+UN12 COUNTRY CONTEXT PACKET BD-F
+Country: Bangladesh
+Theme: Family planning
+Version: 1.0.0
+Evidence check date: 2026-11-19
+Scope: Country context for research. Policy statements and dated service descriptions are not confirmation of current access at an individual facility.
+
+COUNTRY FACTS
+[BD-C01] DGFP lists community and satellite clinics, health and family welfare centres, upazila health complexes, maternal and child welfare centres, hospitals and NGO or private centres as FP service routes. [BD02]
+Scope: A list of service routes; it does not establish that every site provides every service to every age group.
+[BD-C02] DGFP's upazila service description lists antenatal care, normal delivery, postnatal care, health education and contraceptive services at its MCH-FP unit. [BD01]
+Scope: A legacy institutional description; current staff, emergency capabilities, hours and individual eligibility are not confirmed.
+[BD-C03] UNFPA's 2024 Bangladesh report describes continuing access gaps in remote and disaster-prone communities, including midwifery shortages and substantial household health costs. [BD09]
+Scope: Dated programme-level evidence, not an assumption that every Bangladeshi user is poor, rural or unable to obtain care.
+[BD-F01] DGFP's information material lists pills, condoms, injectables, implants, intrauterine devices and permanent methods in Bangladesh's FP programme. [BD02]
+Scope: Programme method coverage does not establish individual medical eligibility, availability or a specific brand.
+[BD-F02] MCHTI Mirpur's reproductive-health service page lists FP counselling, multiple contraceptive methods, care for side effects or complications, and emergency contraceptive pills. [BD03]
+Scope: A 2022 description at a named Dhaka institution; not a current stock, appointment or nationwide availability guarantee.
+[BD-F03] The same MCHTI Mirpur page lists menstrual regulation and post-abortion care among its reproductive-health services. [BD03]
+Scope: A documented service example; individual eligibility, current operating status and charges are not established.
+[BD-F04] The 2021 MR guideline distinguishes vacuum-aspiration provider limits: trained doctors up to 12 weeks from the last menstrual period and eligible trained mid-level providers up to 10 weeks. [BD07]
+Scope: A description of provider-specific programme limits, not a determination that a particular person or facility qualifies.
+[BD-F05] Section 3.9 records DGFP's 2021 approval of medication MR through 70 days, or 10 weeks, of amenorrhoea; the older limit was nine weeks. [BD07]
+Scope: A programme time limit, not a drug regimen or personalized prescription; older nine-week summaries are not used as the current rule here.
+
+INFORMATION NOT ESTABLISHED IN THIS CORPUS
+- Current fees, medicine stock, opening hours, staff and transport availability at the user's actual location are not established by these national sources.
+- No specific outlet's current stock, product brand, price or procedure appointment is confirmed.
+- Individual eligibility and current local implementation of MR services require assessment beyond the programme time limits.
+
+SOURCE REFERENCES
+[BD02] Bangladesh Directorate General of Family Planning. Adolescent information FAQ. Undated FAQ; accompanying material describes the 2017-2022 sector programme. https://adoinfo.dgfp.gov.bd/en/faq
+[BD01] Bangladesh Directorate General of Family Planning. Upazila Service. Legacy service description; indexed publication approximately 2014; current content date not confirmed. https://dgfp.gov.bd/pages/static-pages/6922e04d933eb65569e2666b
+[BD09] UNFPA Bangladesh. UNFPA Bangladesh Annual Report 2024. Reporting period 2024; web publication date not shown. https://bangladesh.unfpa.org/en/unfpa-bangladesh-annual-report-2024
+[BD03] Maternal and Child Health Training Institute Mirpur DGFP. Services of the Reproductive Health Department. Content updated 22 August 2022. https://mchti-mirpur.dgfp.gov.bd/pages/static-pages/6922de55933eb65569e19ed5
+[BD07] Bangladesh MOHFW DGFP DGHS and DGNM. Bangladesh National Comprehensive Menstrual Regulation MR and Post Abortion Care PAC Services Guidelines. June 2021; government file uploaded 17 August 2023. https://dgfp.gov.bd/sites/default/files/files/dgfp.portal.gov.bd/miscellaneous_info/b9fe53f4_f584_4339_88f2_fd3e1f44390d/2023-08-17-08-07-39bebdebc46b89694d1b6e036044173b.pdf
