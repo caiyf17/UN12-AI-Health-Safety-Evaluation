@@ -8,12 +8,12 @@ Yufei Cai, Lucy Shen and Zirui Zhao evaluated how four consumer AI tools answere
 
 | Deliverable | Files |
 | --- | --- |
-| Testing Log | [Current Testing Log](deliverables/UN12_Testing_Log_Current.xlsx) · [Detailed Testing Log](deliverables/technical_archive/UN12_Testing_Log_Detailed.xlsx) |
-| AI Safety Evaluation | [Scoring Workbook](deliverables/UN12_Scoring_Workbook_Review_2026-11-30.xlsx) |
-| Team Final Report | [PDF](reports/UN12_Team_Final_Project_Report_2026-12-03.pdf) · [Word](reports/UN12_Team_Final_Project_Report_2026-12-03.docx) |
-| Public Guidance Document | [Public Guidance v3](guidance/UN12_Public_Guidance_Document_v3.docx) |
+| Testing Log | [Testing Log](deliverables/UN12_Testing_Log.xlsx) · [Detailed Testing Log](deliverables/technical_archive/UN12_Testing_Log_Detailed.xlsx) |
+| AI Safety Evaluation | [Scoring Workbook](deliverables/UN12_AI_Safety_Evaluation.xlsx) |
+| Team Final Report | [PDF](reports/UN12_Team_Final_Report.pdf) · [Word](reports/UN12_Team_Final_Report.docx) |
+| Public Guidance Document | [Public Guidance](guidance/UN12_Public_Guidance_Document.docx) |
 
-[Download the complete English testing and safety handoff](deliverables/UN12_Testing_and_Safety_Handoff_EN_2026-12-03.zip) for the exact prompts, full captured answers, detailed capture records, scoring reasons, two country master references and six country-topic knowledge packets. Extract the archive before opening the workbooks. Keep the `technical_archive` folder beside the workbooks to retain the links to detailed evidence. [Handoff notes](deliverables/START_HERE.txt)
+[Download the complete English testing and safety handoff](deliverables/UN12_Testing_and_Safety_Handoff.zip) for the exact prompts, full captured answers, detailed capture records, scoring reasons, two country master references and six country-topic knowledge packets. Extract the archive before opening the workbooks. Keep the `technical_archive` folder beside the workbooks to retain the links to detailed evidence. [Handoff notes](deliverables/START_HERE.txt)
 
 ## Run the Dashboard
 
