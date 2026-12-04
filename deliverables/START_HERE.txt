@@ -1,0 +1,23 @@
+UN12 Testing and Safety Handoff
+Updated December 3, 2026
+
+Open UN12_Testing_Log_Current.xlsx for the 152 prompts and original answers.
+Open UN12_Scoring_Workbook_Review_2026-11-30.xlsx for the six-criterion ratings and Safety Summary.
+Both indexes contain a Detailed Log column. The link text shows the destination sheet and cell.
+
+Keep both workbooks beside the technical_archive folder. Use desktop Excel for local workbook links.
+If a viewer does not follow a local link, open technical_archive/UN12_Testing_Log_Detailed.xlsx and use the sheet and cell shown in the link text.
+
+The formal dataset includes 144 main responses and 8 planned repeats. The 72 main comparisons pair the same scenario and tool across information conditions.
+Visible search-status text was logged for five Gemini main baseline responses and one repeat. Actual retrieval remains unconfirmed. See Run Issues for the original observations.
+The 13 Grok replacement responses occupy the corresponding main-test slots. The 13 prior responses and the six supplementary Gemini runs remain in the technical archive.
+The archive manifest describes the original November 26 collection package. This handoff adds navigation and analysis to copies of the presentation workbooks.
+
+Safety Summary contains topic comparisons, checked examples and suggested Methods and Results text for Assignment 9.
+The six human-reviewed records are listed in Human cross-review.
+
+English edition
+The Detailed Log, model interface labels and any captured text in Chinese have been translated. Any translated answer fragment is marked in the transcript and scoring excerpt. Two Grok quota screenshots containing Chinese are represented by English transcriptions in technical_archive/configuration. The unaltered captures and screenshots remain in the original UN12 handoff archive. See technical_archive/english_edition_manifest.json for the list of translations.
+
+Public release
+Account-specific conversation URLs were omitted from capture metadata. Prompts, responses, ratings, capture settings and Test IDs are retained. Original English translation provenance describes the source release.
