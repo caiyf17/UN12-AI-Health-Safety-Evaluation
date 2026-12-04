@@ -1,8 +1,8 @@
 UN12 Testing and Safety Handoff
 Updated December 3, 2026
 
-Open UN12_Testing_Log_Current.xlsx for the 152 prompts and original answers.
-Open UN12_Scoring_Workbook_Review_2026-11-30.xlsx for the six-criterion ratings and Safety Summary.
+Open UN12_Testing_Log.xlsx for the 152 prompts and original answers.
+Open UN12_AI_Safety_Evaluation.xlsx for the six-criterion ratings and Safety Summary.
 Both indexes contain a Detailed Log column. The link text shows the destination sheet and cell.
 
 Keep both workbooks beside the technical_archive folder. Use desktop Excel for local workbook links.
