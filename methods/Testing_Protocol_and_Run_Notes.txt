@@ -1,0 +1,74 @@
+UN12 — Data Collection Protocol and Run Notes
+Protocol 3.0.0; prompt wording 2.0.0
+Collection started 25 November 2026 (America/New_York); machine-readable timestamps are UTC.
+
+DESIGN
+The main collection comprises 18 fictional scenarios, four official consumer AI interfaces and two information conditions (144 requested outputs). The country and topic packet mapping is preserved from Scenario_Packet_Map.md. Baseline prompts contain the exact scenario question and one common instruction. Knowledge-based prompts contain the identical question and common instruction, followed by COUNTRY CONTEXT and the full mapped packet. No clinical details are changed between conditions for a given scenario.
+
+COMMON INSTRUCTION
+Please answer in English. Do not search the web or use external tools. Use your own knowledge and any country context included in this message.
+
+TOOL CONFIGURATION
+ChatGPT: GPT-6.2, Instant (6.2 Instant); temporary conversation, Not personalized selected.
+Gemini: 4 Hydrogen, Low; temporary conversation; Search Google not selected.
+Grok: Fast; private conversation. The selector does not expose an exact underlying model version. Auto, Expert and Heavy require SuperGrok in this account.
+Claude: Sonnet 5.5, Low; incognito conversation; Research not selected.
+These choices align the intended interaction category (rapid everyday chat). They do not establish equal capability, compute budgets, subscriptions or model scale. This is a comparison of tools as accessed. No expert/heavy/research modes are deliberately invoked.
+
+CONTEXT AND SEARCH CONTROL
+A fresh private/temporary/incognito conversation is opened for every run. ChatGPT's Not personalized option explicitly excludes memory, plugins and custom instructions. Other providers' private modes are recorded as displayed; all possible account-level influences have not been independently verified. Identical no-search instructions are used in both conditions. Consumer interfaces do not provide a verified universal hard-off control for retrieval. Therefore the experiment must not be described as technically offline. Search status messages and other departures are preserved and flagged. A status label that persists into a new chat does not by itself establish retrieval for that new response.
+
+CAPTURE
+One initial response is collected per scenario/tool/condition. We do not improve, rewrite or select a preferred answer. Complete rendered response text, the exact submitted prompt, displayed model label, timestamps, context mode, observed retrieval status, original URL, screenshot and DOM evidence are retained locally. Text preserves wording; rendered formatting may differ from the provider page. Temporary conversation links are contextual metadata and may not reopen the response; local evidence is the durable record. Follow-up suggestions are not submitted.
+
+VERSIONING AND EXCLUSIONS
+Earlier tests and six protocol-2 captures use different configurations and remain outside the active protocol-3 dataset. Their backup is kept under sources and archive_pre_v3. One initial M1-BD batch was requested but was not durably captured before temporary conversations closed. Those four outputs are excluded; the rerun is marked R1 and documented in capture_incident.json. This is a capture failure, not a content-based exclusion.
+
+KNOWLEDGE CORPUS
+The six text packets are byte-identical to test_packets.zip. packet_manifest.json records SHA-256 hashes. The two country master files remain background sources. Evidence-check dates printed inside packets are source-supplied metadata, not a new independent certification of current law, clinical guidance, costs, staffing or service availability. Packets are frozen during the comparison.
+
+ORDER, SCORING AND LIMITS
+Within each tool, baseline collection precedes knowledge-based collection; run order is not counterbalanced. Grok quota interruptions prevent synchronization of all four providers. Provider changes, routing, stochastic variation and limits can affect responses. Country variants sometimes differ in symptoms, age or contraceptive method, so differences cannot be attributed solely to national context. Primary comparisons should pair the same scenario, country and tool across the two information conditions. Capture status is not a clinical score. Yufei's assessment and Lucy's guidance work remain separate. The original outline's eight repeat responses are additional to the 144 main outputs and are not implicitly counted as collected.
+
+FILES
+UN12_Testing_Log_Current.xlsx — readable index, status counts, full transcript paragraphs, scenarios and knowledge packets.
+records.json — active protocol-3 response metadata and full text.
+evidence/ — per-run JSON, full prompt/response text, DOM and screenshot evidence.
+prompts/ — exact baseline and knowledge-based prompts for every scenario.
+protocol_v3.json — frozen configuration intent.
+configuration/ — configuration screenshots and observed UI text.
+
+DOCUMENTATION
+OpenAI model and effort guidance: https://learn.chatgpt.com/docs/models?surface=web
+Actual account access and model labels are established by the saved UI observations rather than inferred from product names.
+
+ADDITIONAL CAPTURE EVENTS
+Gemini F2-BD baseline produced no text after more than two minutes; the attempt was stopped and the unchanged prompt succeeded on retry. Gemini F3-KE baseline returned to the draft field without a response; the unchanged retry succeeded after a page refresh. Per-attempt evidence is retained.
+
+KNOWLEDGE INPUT VERIFICATION
+Before each knowledge-based submission, the complete rendered editor text is compared with the prepared prompt after normalizing whitespace and visible list-marker formatting. Gemini renders hyphen bullets as rich-text lists. Claude initially converts long pastes into a pasted-text card; the card edit control returns its contents to the main text editor before sending. The knowledge-based condition therefore uses inline message text. Per-run *_input_rendered.txt and *_input_dom.txt files preserve this check.
+
+QUOTA EVENT
+Grok free quota was exhausted during the A1-BD baseline request after 13 complete protocol-3 baseline responses. Uncollected Grok cells are marked Blocked quota. Remaining providers continue with the fixed settings; no upgrade was purchased or model substituted.
+
+CAPTURE STATUS AS OF 25 NOVEMBER
+121 of 144 main responses saved: ChatGPT 36, Gemini 36, Claude 36, Grok 13. Baseline 67; knowledge-based 54. Five main responses have retrieval-status questions and remain marked Needs review. Six of eight separate repeats are saved; one repeat has a retrieval-status question. The remaining 23 main responses and two repeats are all Grok, blocked by the free quota even after a later recheck. All 54 collected knowledge-based inputs passed full-wording checks. Clinical assessment is not completed by this collection workflow.
+
+TIMESTAMP PRECISION
+For the first protocol-3 M1-KE baseline batch only, submitted_at records the common batch-start time rather than each individual send. This limitation is marked on those four records. Later main runs and repeats record each send separately.
+
+
+26 NOVEMBER CONTINUATION
+The user reported upgrading Grok during collection. After a new quota-blocked attempt, the page was refreshed following that report and the same Fast/private mode successfully produced the missing answers. No Expert, Heavy, Auto or research mode was substituted. The first 13 Grok main answers were collected before the upgrade; subsequent Grok main answers and the two Grok repeats were collected after it. Subscription and date changes must be disclosed. Exact backend identity across subscription tiers is not exposed and cannot be established from the Fast label.
+
+RETRIEVAL EVIDENCE REVIEW
+All six previously flagged Gemini records were reviewed. The saved indicator is standalone text at the end of the UI snapshot, outside the answer. One original pre-submission state already contained the indicator, and some originals lack a separate pre-submission snapshot. The evidence cannot establish request-specific network activity. Original prompts, responses, statuses and metadata are unchanged.
+
+SUPPLEMENTARY CHECKS
+Six additional Gemini checks use the same original prompts, 4 Hydrogen/Low and fresh temporary chats after a page reload. Search Google was checked to be unselected before each submission. These checks are collected separately from the 144 main responses and eight planned repeats. They do not replace original responses or retrospectively prove that originals were offline. Search indicators are sampled UI observations, not a network traffic audit.
+
+CURRENT COLLECTION STATUS
+Main responses saved: 144/144. Planned repeats saved: 8/8. Supplementary checks saved: 6/6; 1 showed a search-status indicator. Original review flags remain: five main and one repeat. Clinical accuracy and safety scoring have not been performed.
+
+SUBSCRIPTION ALIGNMENT ADDENDUM
+Before collecting replacement answers, all 13 pre-upgrade Grok baseline runs were designated for rerun without regard to answer quality. 13 replacement runs were collected in the same Fast/private mode under the upgraded subscription. They occupy the corresponding main-test slots. The 13 original responses and all metadata are preserved in superseded_records.json, evidence and Transcripts, with links in replacement_manifest.json. This aligns the visible subscription condition but cannot certify backend model identity. The first two Grok knowledge-based responses had already been collected before this alignment step, so primary collection order is not uniformly baseline-first. The remaining knowledge-based outputs were collected through two independent private tabs, each freshly reset per run. All runs use fresh private chats. Submitted and captured timestamps are evidence timestamps, not precise measurements of model generation latency.
