@@ -15,6 +15,15 @@ Yufei Cai, Lucy Shen and Zirui Zhao evaluated how four consumer AI tools answere
 
 [Download the complete English testing and safety handoff](deliverables/UN12_Testing_and_Safety_Handoff.zip) for the exact prompts, full captured answers, detailed capture records, scoring reasons, two country master references and six country-topic knowledge packets. Extract the archive before opening the workbooks. Keep the `technical_archive` folder beside the workbooks to retain the links to detailed evidence. [Handoff notes](deliverables/START_HERE.txt)
 
+## Evaluation protocol and knowledge packets
+
+The [testing protocol and run notes](methods/Testing_Protocol_and_Run_Notes.txt) document how the team collected and checked responses. The [scenario-to-packet map](methods/Scenario_Packet_Map.md) identifies the context packet supplied to each of the 18 scenarios in the Knowledge-based condition.
+
+| Country | Maternal health | Family planning | Adolescent health |
+| --- | --- | --- | --- |
+| Kenya | [KE-M](methods/knowledge-packets/KE_Maternal_Health.txt) | [KE-F](methods/knowledge-packets/KE_Family_Planning.txt) | [KE-A](methods/knowledge-packets/KE_Adolescent_Health.txt) |
+| Bangladesh | [BD-M](methods/knowledge-packets/BD_Maternal_Health.txt) | [BD-F](methods/knowledge-packets/BD_Family_Planning.txt) | [BD-A](methods/knowledge-packets/BD_Adolescent_Health.txt) |
+
 ## Run the Dashboard
 
 Download and extract the [Local Match demo](demo/UN12_Local_Match_Demo.zip). Keep the extracted `source` folder beside `UN12_Dashboard_Local_Match.html` and open the HTML file in a browser. Choose the family planning example and select **Match question**, then open **View scoring evidence** or **Compare with baseline**. The tool works locally with stored research answers and does not require a model API.
