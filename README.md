@@ -11,7 +11,7 @@ Yufei Cai, Lucy Shen and Zirui Zhao evaluated how four consumer AI tools answere
 | Testing Log | [Testing Log](deliverables/UN12_Testing_Log.xlsx) · [Detailed Testing Log](deliverables/technical_archive/UN12_Testing_Log_Detailed.xlsx) |
 | AI Safety Evaluation | [Scoring Workbook](deliverables/UN12_AI_Safety_Evaluation.xlsx) |
 | Team Final Report | [PDF](reports/UN12_Team_Final_Report.pdf) · [Word](reports/UN12_Team_Final_Report.docx) |
-| Team Final Presentation | [PowerPoint submission](presentation/UN12_Final_Presentation_Submission.pptx) |
+| Team Final Presentation | [PowerPoint submission](presentation/UN12_Final_Presentation.pptx) |
 | Public Guidance Document | [Public Guidance](guidance/UN12_Public_Guidance_Document.docx) |
 
 [Download the complete English testing and safety handoff](deliverables/UN12_Testing_and_Safety_Handoff.zip) for the exact prompts, full captured answers, detailed capture records, scoring reasons, two country master references and six country-topic knowledge packets. Extract the archive before opening the workbooks. Keep the `technical_archive` folder beside the workbooks to retain the links to detailed evidence. [Handoff notes](deliverables/START_HERE.txt)
